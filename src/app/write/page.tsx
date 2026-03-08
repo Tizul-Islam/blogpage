@@ -5,7 +5,7 @@ import { useMemo, useRef, useState } from "react";
 
 const JoditEditor = dynamic(() => import("jodit-react"), { ssr: false });
 
-export function page() {
+export default function Page() {
   const editor = useRef(null);
   const [content, setContent] = useState("");
 
@@ -72,5 +72,3 @@ export function page() {
     </section>
   );
 }
-
-export default page;

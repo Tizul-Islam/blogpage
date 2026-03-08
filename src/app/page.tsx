@@ -3,7 +3,7 @@ import Containts from "@/layouts/Containts";
 import Image from "next/image";
 import Link from "next/link";
 import { LuArrowRight } from "react-icons/lu";
-export default function Home() {
+export default function Page() {
   return (
     <Containts>
       <div className="py-12 lg:py-24 max-w-full mx-auto px-6">
